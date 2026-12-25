@@ -1,0 +1,55 @@
+{
+  "id": "art_oasis_channels",
+  "slug": "governance-of-shared-arid-channels",
+  "status": "published",
+  "featured": false,
+  "category": "Environmental Studies",
+  "categoryFa": "مطالعات محیطی",
+  "tags": [
+    "hydrology",
+    "commons",
+    "qanat",
+    "climate"
+  ],
+  "coverImage": "/src/assets/images/cover_water_infrastructure_1798039021507.jpg",
+  "additionalImages": [],
+  "readingTime": 8,
+  "viewCount": 289,
+  "publishDate": "2026-09-22",
+  "authorId": "local-author",
+  "authorName": "Mohammad Pahlvani",
+  "authorNameFa": "محمد پهلوانی",
+  "theme": {
+    "appearance": "light",
+    "primaryColor": "#1a5336",
+    "secondaryColor": "#6f7f56",
+    "accentColor": "#1e6b45",
+    "backgroundColor": "#f4f6f2",
+    "textColor": "#1b241f",
+    "cardColor": "#ffffff",
+    "borderColor": "#d5ddd4",
+    "buttonColor": "#1a5336",
+    "headingColor": "#102118",
+    "linkColor": "#1a5336",
+    "gradient": "linear-gradient(180deg, #e7eee4 0%, #f4f6f2 100%)"
+  },
+  "en": {
+    "title": "Living Channels: Civic Governance Along Shared Arid Water Lines",
+    "subtitle": "How cooperative time-division ledgers sustained desert oasis agriculture across centuries of rainfall volatility.",
+    "summary": "Physical gravity channels endure only when paired with transparent social allocation rules. We trace how rotating time shares adapted smoothly to dry and wet years.",
+    "seoTitle": "Living Channels – Civic Governance Along Shared Arid Water Lines",
+    "seoDescription": "How cooperative water-sharing ledgers sustained oasis agriculture through seasonal drought and ecological variance.",
+    "content": "<p>An irrigation channel carved through limestone is half engineering and half treaty. Viewed from above, the slender ribbon of greenery appears to follow a purely topographic line, yet every bend and stone sluice reflects generations of negotiated right-of-way and maintenance duty.</p>\n<h2>01. Time Shares Over Fixed Volume</h2>\n<p>Where river discharge fluctuates dramatically between snowmelt spring and late-summer drought, promising each household a fixed volumetric quota invites conflict. Traditional oasis communities instead distributed <em>proportions of flow time</em>—turning scarcity into a symmetrically shared percentage rather than a zero-sum dispute.</p>\n<ul>\n  <li><strong>Proportional Resilience:</strong> Every shareholder absorbs identical percentage variance during drought cycles.</li>\n  <li><strong>Public Accountability:</strong> Turnovers occurred at visible central masonry junctions overseen by elected stewards.</li>\n  <li><strong>Labor Coupling:</strong> Maintenance obligations scaled directly with active share ownership.</li>\n</ul>\n<h2>02. Lessons for Modern Commons</h2>\n<p>As metropolitan watersheds confront heightened climatic variability, algorithmic water markets frequently struggle with transparency and trust. Lightweight proportional ledgers modeled on historical oasis charters offer an interpretable alternative grounded in civic legibility.</p>"
+  },
+  "fa": {
+    "title": "جوی‌های زنده: حکمرانی مدنی در امتداد آبراه‌های مشترک مناطق خشک",
+    "subtitle": "چگونه دفاتر تقسیم زمانی همیارانه، کشاورزی واحه‌ها را در برابر نوسان بارش‌ها پایدار نگاه داشتند.",
+    "summary": "کانال‌های ثقلی تنها زمانی دوام می‌آورند که با قواعد شفاف تخصیص اجتماعی همراه باشند. در این نوشتار چگونگی سازگاری سهم‌های زمانی با سال‌های خشک و پرآب بررسی می‌شود.",
+    "seoTitle": "جوی‌های زنده – حکمرانی مدنی آب در مناطق خشک",
+    "seoDescription": "بررسی نظام‌های تعاونی تقسیم زمانی آب و تاب‌آوری اکولوژیکی در زیست‌بوم‌های واحه‌ای.",
+    "content": "<p>یک کانال آبیاری حکاکی‌شده در سنگ آهک، نیمی مهندسی و نیمی پیمان اجتماعی است. از نمای هوایی، نوار باریک سبزینه گویی تنها تابع توپوگرافی زمین است، اما هر پیچ و دریچه سنگی یادآور نسل‌ها مذاکره بر سر حق‌العبور و نگهداری جمعی است.</p>\n<h2>۰۱. سهم زمانی به‌جای حجم ثابت</h2>\n<p>در جایی که دبی آب میان ذوب برف بهار و خشکی اواخر تابستان نوسان شدید دارد، وعده حجم ثابت آب به هر خانوار زمینه‌ساز منازعه می‌شود. جوامع واحه‌ای در عوض <em>نسبت‌هایی از زمان جریان</em> را توزیع می‌کردند تا کم‌آبی به‌صورت درصدی هم‌تراز میان همگان تقسیم شود.</p>\n<ul>\n  <li><strong>تاب‌آوری نسبی:</strong> هر سهام‌دار در دوره‌های خشکسالی دقیقاً همان درصد افت را تجربه می‌کند.</li>\n  <li><strong>پاسخ‌گویی علنی:</strong> جابه‌جایی نوبت‌ها در مقسم‌های سنگی مرکزی و با نظارت معتمدان منتخب انجام می‌شد.</li>\n  <li><strong>پیوند سهم و نگهداری:</strong> وظیفه لایروبی متناسب با میزان سهم واقعی هر عضو بود.</li>\n</ul>\n<h2>۰۲. درس‌هایی برای منابع مشترک معاصر</h2>\n<p>هم‌زمان با تشدید ناپایداری اقلیمی در حوضه‌های آبریز شهری، بازارهای پیچیده آب اغلب با چالش اعتماد و شفافیت روبه‌رو می‌شوند. دفاتر سهم‌بندی نسبی با الهام از سنت‌های واحه‌ای، الگویی خوانا و قابل درک برای مدیریت مشارکتی منابع محدود فراهم می‌کنند.</p>"
+  },
+  "references": [],
+  "createdAt": "2026-09-22T00:00:00.000Z",
+  "updatedAt": "2026-09-22T00:00:00.000Z"
+}

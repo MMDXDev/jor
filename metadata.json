@@ -1,0 +1,6 @@
+{
+  "name": "Nashr Journal",
+  "description": "A bilingual Persian and English academic publishing platform with per-article custom editorial themes and a private admin studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

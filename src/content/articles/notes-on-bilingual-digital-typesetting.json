@@ -1,0 +1,55 @@
+{
+  "id": "art_bilingual_typography",
+  "slug": "notes-on-bilingual-digital-typesetting",
+  "status": "published",
+  "featured": false,
+  "category": "Linguistics",
+  "categoryFa": "زبان‌شناسی",
+  "tags": [
+    "typography",
+    "rtl",
+    "persian",
+    "editorial-design"
+  ],
+  "coverImage": "/src/assets/images/cover_linguistics_script_1798039022171.jpg",
+  "additionalImages": [],
+  "readingTime": 7,
+  "viewCount": 412,
+  "publishDate": "2026-08-30",
+  "authorId": "local-author",
+  "authorName": "Mohammad Pahlvani",
+  "authorNameFa": "محمد پهلوانی",
+  "theme": {
+    "appearance": "light",
+    "primaryColor": "#2c3e66",
+    "secondaryColor": "#6b7280",
+    "accentColor": "#374e80",
+    "backgroundColor": "#f8f8fb",
+    "textColor": "#1e2430",
+    "cardColor": "#ffffff",
+    "borderColor": "#dde1ea",
+    "buttonColor": "#2c3e66",
+    "headingColor": "#121826",
+    "linkColor": "#2c3e66",
+    "gradient": "linear-gradient(180deg, #edf0f7 0%, #f8f8fb 100%)"
+  },
+  "en": {
+    "title": "Two Directions on One Sheet: Notes on Bilingual Digital Typesetting",
+    "subtitle": "Balancing Persian vertical rhythm and Latin serif texture without favoring either reading tradition.",
+    "summary": "When Arabic-script Persian and Latin English share a single academic interface, mirrored directionality is only the beginning. Optical scale, baseline calm, and leading matter just as deeply.",
+    "seoTitle": "Two Directions on One Sheet – Bilingual Digital Typesetting",
+    "seoDescription": "Practical typographic observations on pairing Persian RTL prose with Latin editorial serif systems on the web.",
+    "content": "<p>Many supposedly bilingual websites treat right-to-left text as a mechanical CSS flip. They mirror margins, swap arrows, and leave Latin line heights untouched—leaving Persian paragraphs feeling cramped and breathlessly dense.</p>\n<h2>01. Optical Density and Leading</h2>\n<p>Cursive Persian script carries a different vertical silhouette than Latin print: ascenders and descenders intertwine gracefully inside connected words, requiring approximately <strong>10–15% more leading</strong> for effortless long-form eye tracking across a sixty-five-character line.</p>\n<blockquote>“True bilingual hospitality means neither language ever feels like a guest squeezed into the furniture of the other.”</blockquote>\n<h2>02. Logical Properties Over Physical Margins</h2>\n<p>Modern CSS logical properties—such as <code>margin-inline-start</code>, <code>padding-inline-end</code>, and <code>text-align: start</code>—eliminate fragile directional overrides while allowing citations, code samples, and numerals to isolate cleanly inside bidirectional paragraphs.</p>"
+  },
+  "fa": {
+    "title": "دو جهت بر یک صفحه: یادداشت‌هایی درباره حروف‌چینی دیجیتال دوزبانه",
+    "subtitle": "ایجاد تعادل میان ضرباهنگ عمودی خط فارسی و بافت سریف لاتین بدون ترجیح یک سنت خوانش بر دیگری.",
+    "summary": "هنگامی که خط فارسی و لاتین در یک نشریه پژوهشی کنار هم قرار می‌گیرند، معکوس‌سازی جهت تنها نقطه آغاز است. مقیاس بصری، آرامش خط کرسی و فاصله سطرها نقشی تعیین‌کننده دارند.",
+    "seoTitle": "دو جهت بر یک صفحه – حروف‌چینی دوزبانه در وب",
+    "seoDescription": "تأملات کاربردی تایپوگرافی درباره همنشینی متون فارسی راست‌به‌چپ و لاتین چپ‌به‌راست در نشر دیجیتال.",
+    "content": "<p>بسیاری از وب‌سایت‌های به‌ظاهر دوزبانه با متون راست‌به‌چپ همچون یک چرخش مکانیکی در استایل برخورد می‌کنند؛ حاشیه‌ها را آینه می‌کنند اما فاصله خطوط لاتین را دست‌نخورده باقی می‌گذارند و نتیجه، پاراگراف‌های فارسی فشرده و خسته‌کننده است.</p>\n<h2>۰۱. تراکم بصری و فاصله خطوط</h2>\n<p>خط متصل فارسی نیم‌رخ عمودی متفاوتی نسبت به حروف مجزای لاتین دارد؛ کشیدگی‌ها و کرسی‌های پیوسته نیازمند حدود <strong>۱۰ تا ۱۵ درصد فاصله سطر بیشتر</strong> هستند تا چشم خواننده در متون بلند پژوهشی بدون تنش حرکت کند.</p>\n<blockquote>«میزبانی اصیل دوزبانه زمانی رخ می‌دهد که هیچ زبانی احساس نکند مهمانی است که در چیدمان زبان دیگر فشرده شده است.»</blockquote>\n<h2>۰۲. ویژگی‌های منطقی به‌جای حاشیه‌های فیزیکی</h2>\n<p>به‌کارگیری ویژگی‌های منطقی در CSS مانند <code>margin-inline-start</code> و <code>text-align: start</code> نیاز به بازنویسی‌های شکننده را از میان می‌برد و امکان می‌دهد ارجاع‌ها، نمونه‌کدها و عبارات دوجهته با نظم کامل در دل پاراگراف‌ها بنشینند.</p>"
+  },
+  "references": [],
+  "createdAt": "2026-08-30T00:00:00.000Z",
+  "updatedAt": "2026-08-30T00:00:00.000Z"
+}

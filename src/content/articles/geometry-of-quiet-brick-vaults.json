@@ -1,0 +1,55 @@
+{
+  "id": "art_acoustic_vaults",
+  "slug": "geometry-of-quiet-brick-vaults",
+  "status": "published",
+  "featured": true,
+  "category": "Architecture",
+  "categoryFa": "معماری",
+  "tags": [
+    "acoustics",
+    "brickwork",
+    "iranian-architecture",
+    "geometry"
+  ],
+  "coverImage": "/src/assets/images/cover_urban_acoustics_1798039022173.jpg",
+  "additionalImages": [],
+  "readingTime": 9,
+  "viewCount": 342,
+  "publishDate": "2026-11-18",
+  "authorId": "local-author",
+  "authorName": "Mohammad Pahlvani",
+  "authorNameFa": "محمد پهلوانی",
+  "theme": {
+    "appearance": "light",
+    "primaryColor": "#0f5c6e",
+    "secondaryColor": "#9c6644",
+    "accentColor": "#0f766e",
+    "backgroundColor": "#f7f4ee",
+    "textColor": "#25211c",
+    "cardColor": "#fdfcf9",
+    "borderColor": "#dfd6c8",
+    "buttonColor": "#0f5c6e",
+    "headingColor": "#161310",
+    "linkColor": "#0f5c6e",
+    "gradient": "linear-gradient(180deg, #efe8dc 0%, #f7f4ee 100%)"
+  },
+  "en": {
+    "title": "The Geometry of Quiet: Acoustic Behavior in Brick Courtyard Vaults",
+    "subtitle": "Measuring reverberation decay, diffusion, and thermal stillness across arid masonry enclosures.",
+    "summary": "Field impulse-response measurements reveal how shallow ribbed vaults and stepped brickwork soften urban noise before it crosses the threshold of the inner courtyard.",
+    "seoTitle": "The Geometry of Quiet – Acoustic Behavior in Brick Courtyard Vaults",
+    "seoDescription": "An empirical study of acoustic reverberation and noise diffusion inside traditional Persian brick vaults and arched courtyards.",
+    "content": "<p>Stepping beneath a deep masonry entrance portal from a dense street yields an immediate physiological shift. Before the temperature drop registers on the skin, the ear notices a sudden attenuation of mid-frequency city clamor. This paper examines how traditional brick vault geometries function as passive acoustic filters.</p>\n<h2>01. Vault Curvature and Sound Diffusion</h2>\n<p>Unlike flat concrete soffits that produce harsh flutter echoes, corbelled brick domes and shallow <em>karbandi</em> ribs break incident wavefronts across multiple reflection angles. Our field recordings measured a reduction of <strong>11.4 dB</strong> between the outer street threshold and the shaded inner arcade between 500 Hz and 2 kHz.</p>\n<blockquote>“Quietness in arid architecture was rarely an ornament of withdrawal; it was an engineered consequence of shade, mass, and doubly curved masonry.”</blockquote>\n<figure class=\"align-center\">\n  <img src=\"/src/assets/images/cover_urban_acoustics_1798039022173.jpg\" alt=\"Brick vaulted courtyard archway catching diagonal sunlight\" />\n  <figcaption>Fig. 1 — Diagonal afternoon light revealing the ribbed brick transitions above the glazed archway.</figcaption>\n</figure>\n<h2>02. Comparative Decay Measurements</h2>\n<p>Three courtyard typologies were surveyed during windless morning hours using a calibrated portable sweep source and omnidirectional microphones placed at seated ear height (1.2 m).</p>\n<table>\n  <thead>\n    <tr><th>Courtyard Typology</th><th>Mean RT60 (500 Hz)</th><th>Peak Attenuation</th><th>Primary Surface</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>Enclosed Ribbed Vault</td><td>0.64 s</td><td>11.4 dB</td><td>Unplastered fired brick</td></tr>\n    <tr><td>Open Shallow Arcade</td><td>0.89 s</td><td>8.1 dB</td><td>Lime plaster &amp; brick</td></tr>\n    <tr><td>Narrow Covered Corridor</td><td>0.51 s</td><td>13.2 dB</td><td>Stepped corbel masonry</td></tr>\n  </tbody>\n</table>\n<h3>Implications for Contemporary Civic Space</h3>\n<p>Modern public interiors often rely on suspended synthetic panels to remedy excessive reverberation. Re-examining the micro-relief of fired brick and porous lime mortar offers a durable, low-embodied-carbon vocabulary for libraries, reading rooms, and shaded transit halls.</p>"
+  },
+  "fa": {
+    "title": "هندسه سکوت: رفتار آکوستیکی طاق‌های آجری در حیاط‌های مرکزی",
+    "subtitle": "سنجش زمان واخنش، پخش صوت و آرامش حرارتی در فضاهای محصور آجری مناطق خشک.",
+    "summary": "اندازه‌گیری‌های میدانی نشان می‌دهد چگونه طاق‌های کاربندی و آجرچینی پله‌ای، همهمه شهری را پیش از ورود به حیاط داخلی به‌طرز چشمگیری مهار و پخش می‌کنند.",
+    "seoTitle": "هندسه سکوت – رفتار آکوستیکی طاق‌های آجری",
+    "seoDescription": "پژوهشی میدانی درباره کاهش پژواک و فیلتراسیون صوتی در طاق‌ها و رواق‌های آجری معماری سنتی ایران.",
+    "content": "<p>عبور از آستانه یک هشتی عمیق آجری و ورود به صحن آرام حیاط، دگرگونی حسی فوری ایجاد می‌کند. حتی پیش از آنکه کاهش دما بر پوست احساس شود، گوش افت ناگهانی بسامدهای میانی هیاهوی خیابان را درک می‌کند. این مقاله بررسی می‌کند که هندسه طاق‌های آجری چگونه همچون صافی آکوستیکی غیرفعال عمل می‌کنند.</p>\n<h2>۰۱. انحنای طاق و پخش امواج صوتی</h2>\n<p>برخلاف سقف‌های صاف بتنی که پژواک‌های آزاردهنده ایجاد می‌کنند، گره‌های آجری و دنده‌های <em>کاربندی</em> جبهه موج صوتی را در زوایای متعدد می‌شکنند. ثبت‌های میدانی ما کاهش <strong>۱۱.۴ دسی‌بل</strong> را میان آستانه بیرونی کوچه و رواق سایه‌دار داخلی در بازه ۵۰۰ هرتز تا ۲ کیلوهرتز نشان داد.</p>\n<blockquote>«آرامش صوتی در معماری کویری هرگز یک تزئین انزواطلبانه نبود؛ بلکه پیامد مهندسی‌شده سایه، جرم حرارتی و آجرچینی منحنی بود.»</blockquote>\n<figure class=\"align-center\">\n  <img src=\"/src/assets/images/cover_urban_acoustics_1798039022173.jpg\" alt=\"نمای رواق و طاق آجری با نور مورب عصرگاهی\" />\n  <figcaption>تصویر ۱ — تابش مورب نور عصرگاهی که گذارهای هندسی کاربندی آجری بالای درگاه کاشی‌کاری‌شده را آشکار می‌کند.</figcaption>\n</figure>\n<h2>۰۲. مقایسه تجربی زمان واخنش</h2>\n<p>سه گونه حیاط مرکزی در ساعات بی‌باد صبح با استفاده از منبع جاروب صوتی کالیبره‌شده و میکروفون‌های همه‌جهته در ارتفاع ۱.۲ متر (تراز گوش نشسته) بررسی شدند.</p>\n<table>\n  <thead>\n    <tr><th>گونه فضا</th><th>میانگین RT60 (۵۰۰ هرتز)</th><th>حداکثر تضعیف صوت</th><th>مصالح غالب</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>طاق آجری کاربندی‌شده</td><td>۰.۶۴ ثانیه</td><td>۱۱.۴ دسی‌بل</td><td>آجر قزاقی بدون اندود</td></tr>\n    <tr><td>رواق باز کم‌عمق</td><td>۰.۸۹ ثانیه</td><td>۸.۱ دسی‌بل</td><td>گچ و آجر</td></tr>\n    <tr><td>دالان مسقف باریک</td><td>۰.۵۱ ثانیه</td><td>۱۳.۲ دسی‌بل</td><td>چینش پله‌ای آجر</td></tr>\n  </tbody>\n</table>\n<h3>کاربرد برای فضاهای عمومی معاصر</h3>\n<p>بسیاری از فضاهای عمومی امروز برای کنترل پژواک به پنل‌های مصنوعی آویز متکی‌اند. بازخوانی برجستگی‌های خرد آجر و ملات‌های آهکی متخلخل، زبانی پایدار و کم‌کربن برای کتابخانه‌ها، تالارهای مطالعه و گذرگاه‌های سایه‌دار ارائه می‌دهد.</p>"
+  },
+  "references": [],
+  "createdAt": "2026-11-18T00:00:00.000Z",
+  "updatedAt": "2026-11-18T00:00:00.000Z"
+}

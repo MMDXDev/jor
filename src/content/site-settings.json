@@ -1,0 +1,91 @@
+{
+  "id": "site",
+  "siteNameEn": "Nashr Journal",
+  "siteNameFa": "نشریه نشر",
+  "taglineEn": "Independent Bilingual Research & Essays",
+  "taglineFa": "پژوهش‌ها و جستارهای مستقل دوزبانه",
+  "logoUrl": "",
+  "faviconUrl": "",
+  "defaultLanguage": "en",
+  "defaultAppearance": "light",
+  "defaultTheme": {
+    "appearance": "light",
+    "primaryColor": "#1b3b6f",
+    "secondaryColor": "#4c648a",
+    "accentColor": "#1b3b6f",
+    "backgroundColor": "#faf9f6",
+    "textColor": "#1c1b18",
+    "cardColor": "#ffffff",
+    "borderColor": "#e4e1d9",
+    "buttonColor": "#1b3b6f",
+    "headingColor": "#121210",
+    "linkColor": "#1b3b6f",
+    "gradient": ""
+  },
+  "heroTitleEn": "Slow scholarship across architecture, computation, and language.",
+  "heroTitleFa": "پژوهش ژرف در تقاطع معماری، تاریخ محاسبه و زبان.",
+  "heroSubtitleEn": "An independent bilingual journal publishing long-form research papers, field essays, and archival notes in both Persian and English—each composed with its own editorial atmosphere.",
+  "heroSubtitleFa": "نشریه‌ای مستقل و دوزبانه برای انتشار مقالات پژوهشی، جستارهای میدانی و یادداشت‌های بایگانی به دو زبان فارسی و انگلیسی؛ هر مقاله با هویت بصری اختصاصی خود.",
+  "heroImage": "",
+  "authorNameEn": "Mohammad Pahlvani",
+  "authorNameFa": "محمد پهلوانی",
+  "authorRoleEn": "Independent Researcher & Graduate Fellow",
+  "authorRoleFa": "پژوهشگر مستقل و دانشجوی تحصیلات تکمیلی",
+  "aboutTitleEn": "About the Author & Publication",
+  "aboutTitleFa": "درباره نویسنده و نشریه",
+  "aboutBioEn": "Nashr Journal began as a quiet digital monograph archive for long-form writing that resists hurried feeds. Working across Persian and English, my research investigates the intersections of historical infrastructure, computational geometry, acoustic architecture, and archival philology.\n\nEvery essay published here undergoes parallel composition in both languages rather than literal translation—allowing rhythm, conceptual nuance, and typographic clarity to remain native to both RTL and LTR reading traditions.",
+  "aboutBioFa": "نشریه نشر به‌عنوان بایگانی دیجیتال آرامی برای نوشته‌های بلند پژوهشی آغاز به کار کرد تا از شتاب‌زدگی شبکه‌های روزمره فاصله بگیرد. پژوهش‌های من در دو زبان فارسی و انگلیسی بر پیوند میان زیرساخت‌های تاریخی، هندسه محاسباتی، آکوستیک معماری و نسخه‌پژوهی متمرکز است.\n\nهر جستار در این نشریه به‌صورت هم‌زمان در دو زبان تألیف می‌شود تا ضرباهنگ جمله، دقت مفهومی و خوانایی تایپوگرافیک در هر دو سنت نوشتاری راست‌به‌چپ و چپ‌به‌راست اصیل باقی بماند.",
+  "aboutImage": "",
+  "researchInterestsEn": "Architectural Acoustics · History of Mathematical Instruments · Arid Water Infrastructure · Bilingual Typography · Archival Philology",
+  "researchInterestsFa": "آکوستیک معماری · تاریخ ابزارهای ریاضی · زیرساخت‌های آبی مناطق خشک · تایپوگرافی دوزبانه · نسخه‌پژوهی بایگانی",
+  "contactEmail": "mohammadpahlvani255@gmail.com",
+  "contactLocationEn": "Independent Research Studio",
+  "contactLocationFa": "پژوهشکده مستقل",
+  "socialLinks": [
+    {
+      "platform": "scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com"
+    },
+    {
+      "platform": "orcid",
+      "label": "ORCID",
+      "url": "https://orcid.org"
+    },
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://linkedin.com"
+    }
+  ],
+  "navItems": [
+    {
+      "labelEn": "Home",
+      "labelFa": "صفحه اصلی",
+      "path": "/"
+    },
+    {
+      "labelEn": "Articles",
+      "labelFa": "مقالات",
+      "path": "/articles"
+    },
+    {
+      "labelEn": "About",
+      "labelFa": "درباره",
+      "path": "/about"
+    },
+    {
+      "labelEn": "Contact",
+      "labelFa": "تماس",
+      "path": "/contact"
+    }
+  ],
+  "footerTextEn": "© 2026 Nashr Journal. Published independently in Persian and English.",
+  "footerTextFa": "© ۱۴۰۵ نشریه نشر. انتشار مستقل به دو زبان فارسی و انگلیسی.",
+  "updatedAt": "2026-12-23T00:00:00.000Z"
+}

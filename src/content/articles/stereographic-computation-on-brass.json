@@ -1,0 +1,55 @@
+{
+  "id": "art_brass_astrolabe",
+  "slug": "stereographic-computation-on-brass",
+  "status": "published",
+  "featured": true,
+  "category": "History of Science",
+  "categoryFa": "تاریخ علم",
+  "tags": [
+    "astrolabe",
+    "computation",
+    "geometry",
+    "instruments"
+  ],
+  "coverImage": "/src/assets/images/cover_computation_history_1798039021176.jpg",
+  "additionalImages": [],
+  "readingTime": 11,
+  "viewCount": 518,
+  "publishDate": "2026-10-09",
+  "authorId": "local-author",
+  "authorName": "Mohammad Pahlvani",
+  "authorNameFa": "محمد پهلوانی",
+  "theme": {
+    "appearance": "dark",
+    "primaryColor": "#d4a656",
+    "secondaryColor": "#9e824c",
+    "accentColor": "#e0b86b",
+    "backgroundColor": "#121519",
+    "textColor": "#e9e5dc",
+    "cardColor": "#1a1f25",
+    "borderColor": "#2b323c",
+    "buttonColor": "#d4a656",
+    "headingColor": "#fbf7ee",
+    "linkColor": "#e0b86b",
+    "gradient": "linear-gradient(180deg, #1b212a 0%, #121519 100%)"
+  },
+  "en": {
+    "title": "Stereographic Computation on Brass: The Astrolabe as Analog Compiler",
+    "subtitle": "Translating spherical trigonometry into tactile rotating plates and engraved coordinate lookup tables.",
+    "summary": "Long before digital processors, instrument makers encoded complex coordinate transformations into brass plates using angle-preserving stereographic projection.",
+    "seoTitle": "Stereographic Computation on Brass – The Astrolabe as Analog Compiler",
+    "seoDescription": "Exploring the mathematical elegance of stereographic projection and analog computation in historical brass astrolabes.",
+    "content": "<p>Every rotating plate inside a planispheric astrolabe represents a solved family of spherical triangles frozen into metal. To evaluate the altitude of a star at an arbitrary hour, the observer performs no algebraic division—only physical rotation of a punctured brass star-map over an engraved horizon grid.</p>\n<h2>01. Preserving Angles Under Projection</h2>\n<p>The mathematical miracle of the astrolabe rests on two theorems of stereographic projection from the South Celestial Pole onto the equatorial plane: circles on the sphere map to circles (or straight lines) on the plate, and local angles remain invariant. That conformal property makes celestial compasses readable with a single straightedge and divider.</p>\n<pre><code>// Stereographic projection from sphere (lat phi, lon lambda)\nfunction projectPoint(phiRad: number, lambdaRad: number) {\n  const r = Math.tan((Math.PI / 2 - phiRad) / 2);\n  return {\n    x: r * Math.cos(lambdaRad),\n    y: r * Math.sin(lambdaRad),\n  };\n}</code></pre>\n<h2>02. Modular Plates for Latitude</h2>\n<p>Because the horizon grid changes with observer latitude while the star map remains constant, medieval workshops designed interchangeable tympan plates stacked inside the recessed <em>mater</em>. In contemporary software terms, the instrument separates immutable celestial data from runtime environmental configuration.</p>\n<blockquote>“An instrument is not merely a tool for reading the sky; it is a durable argument about how continuous geometry can be held in one hand.”</blockquote>\n<p>Studying engraved error tolerances on surviving seventeenth-century brass plates reveals sub-millimeter scriber precision achieved solely through iterative geometric construction—a quiet reminder of how deeply visual intuition and formal rigor reinforce one another.</p>"
+  },
+  "fa": {
+    "title": "محاسبه استریوگرافیک بر برنج: اسطرلاب به‌مثابه کامپایلر آنالوگ",
+    "subtitle": "تبدیل مثلثات کروی به صفحات چرخان لمس‌پذیر و جداول مختصات حک‌شده.",
+    "summary": "مدت‌ها پیش از پردازنده‌های دیجیتال، سازندگان ابزارهای نجومی تبدیل‌های پیچیده مختصات را با تصویرسازی هم‌زاویه استریوگرافیک بر صفحات برنجی کدگذاری می‌کردند.",
+    "seoTitle": "محاسبه استریوگرافیک بر برنج – اسطرلاب به‌مثابه ابزار محاسباتی",
+    "seoDescription": "تحلیل ریاضی تصویرسازی استریوگرافیک و مفهوم محاسبات آنالوگ در اسطرلاب‌های برنجی تاریخی.",
+    "content": "<p>هر صفحه چرخان در درون یک اسطرلاب مسطح، خانواده‌ای از مثلث‌های کروی حل‌شده است که در فلز منجمد شده‌اند. برای محاسبه ارتفاع یک ستاره در ساعتی دلخواه، رصدگر هیچ تقسیم جبری انجام نمی‌دهد؛ بلکه تنها عنکبوت مشبک ستارگان را بر فراز شبکه افق حک‌شده می‌چرخاند.</p>\n<h2>۰۱. حفظ زوایا در تصویرسازی</h2>\n<p>شگفتی ریاضی اسطرلاب بر دو قضیه تصویرسازی استریوگرافیک از قطب جنوب آسمانی بر صفحه استوا استوار است: دایره‌های روی کره به دایره (یا خط راست) بر صفحه تبدیل می‌شوند و زوایای محلی بدون تغییر باقی می‌مانند. این ویژگی هم‌زاویه باعث می‌شود نقشه‌های آسمانی تنها با پرگار و خط‌کش قابل رسم و خوانش باشند.</p>\n<pre><code>// Stereographic projection from sphere (lat phi, lon lambda)\nfunction projectPoint(phiRad: number, lambdaRad: number) {\n  const r = Math.tan((Math.PI / 2 - phiRad) / 2);\n  return {\n    x: r * Math.cos(lambdaRad),\n    y: r * Math.sin(lambdaRad),\n  };\n}</code></pre>\n<h2>۰۲. صفحات ماژولار برای عرض‌های جغرافیایی</h2>\n<p>از آن‌جا که شبکه افق با تغییر عرض جغرافیایی رصدگر دگرگون می‌شود اما نقشه ستارگان ثابت می‌ماند، کارگاه‌های تاریخی صفحه‌های قابل تعویض را درون گودی <em>ام‌الاسطرلاب</em> جای می‌دادند. به زبان مهندسی نرم‌افزار امروز، این ابزار داده ثابت آسمانی را از پیکربندی محیطی جدا می‌کند.</p>\n<blockquote>«ابزار علمی تنها وسیله‌ای برای خواندن آسمان نیست؛ برهانی ماندگار است درباره اینکه هندسه پیوسته چگونه در کف یک دست جا می‌گیرد.»</blockquote>\n<p>بررسی دقت خط‌کشی بر اسطرلاب‌های باقی‌مانده از سده‌های گذشته نشان می‌دهد صنعتگران با تکرار ساخت‌وسازهای هندسی به دقتی کمتر از یک میلی‌متر دست می‌یافتند؛ یادآوری گویایی از پیوند شهود بصری و استحکام صوری.</p>"
+  },
+  "references": [],
+  "createdAt": "2026-10-09T00:00:00.000Z",
+  "updatedAt": "2026-10-09T00:00:00.000Z"
+}
